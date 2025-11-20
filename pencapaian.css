@@ -1,0 +1,82 @@
+:root {
+  --main-color: #2b6cb0;
+  --bg-color: #f0f4ff;
+  --radius: 14px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-color);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.achievement-container {
+  width: 90%;
+  max-width: 1100px;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.sub {
+  color: #4a5568;
+  margin-top: -10px;
+  margin-bottom: 30px;
+}
+
+#achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+}
+
+.city-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.city-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 2px solid var(--main-color);
+  padding: 8px;
+  background: #fff;
+}
+
+.city-card h3 {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: var(--main-color);
+}
+
+.title {
+  margin-top: 6px;
+  font-weight: 600;
+  color: #2d3748;
+  text-align: center;
+}
+
+.back-btn {
+  margin-top: 40px;
+  padding: 10px 25px;
+  background: var(--main-color);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
